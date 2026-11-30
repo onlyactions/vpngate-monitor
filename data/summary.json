@@ -1,145 +1,145 @@
 {
  "meta": {
-  "fetched_at": "2026-11-29T04:26:13Z",
+  "fetched_at": "2026-11-30T04:43:49Z",
   "source": "https://www.vpngate.net/api/iphone/",
   "http_status": 200,
-  "raw_bytes": 1306766,
-  "sha256": "7e8be896f5576d0c1a4d4c69755b7a203f876e38220232a693afe40e63ac040c",
-  "duration_s": 1.61,
-  "rows_parsed": 97,
+  "raw_bytes": 1347380,
+  "sha256": "5b3cb531c637016775cca866de0081230ae748f4cc4083266cdf446b514bf1ad",
+  "duration_s": 2.04,
+  "rows_parsed": 100,
   "rows_malformed": 0,
-  "rows_cleaned": 94,
-  "rows_dropped_invalid": 3,
+  "rows_cleaned": 98,
+  "rows_dropped_invalid": 2,
   "removed_exact_duplicates": 0,
-  "removed_same_ip_duplicates": 1,
-  "unique_servers": 93,
-  "with_endpoint": 93,
-  "registry_size": 1756,
-  "test_plan_size": 1756,
-  "test_plan_current": 93,
+  "removed_same_ip_duplicates": 0,
+  "unique_servers": 98,
+  "with_endpoint": 98,
+  "registry_size": 1806,
+  "test_plan_size": 1806,
+  "test_plan_current": 98,
   "recall_days": 30
  },
- "fetched": 93,
- "tested": 1756,
- "alive": 544,
- "dead": 1212,
+ "fetched": 98,
+ "tested": 1806,
+ "alive": 566,
+ "dead": 1240,
  "untested": 0,
- "alive_pct": 30.979498861047837,
- "usability": 63.44086021505376,
- "avg_mbps": 14.396648250460405,
- "median_mbps": 15.86,
- "max_mbps": 131.33,
- "avg_up_mbps": 2.48,
- "max_up_mbps": 15.87,
- "clean_exits": 153,
- "residential_exits": 544,
- "mobile_exits": 4,
- "mismatches": 1,
- "historical_known": 1663,
- "revived": 485,
- "avg_connect_ms": 3110.2113970588234,
+ "alive_pct": 31.33997785160576,
+ "usability": 60.204081632653065,
+ "avg_mbps": 15.02127659574468,
+ "median_mbps": 17.09,
+ "max_mbps": 57.86,
+ "avg_up_mbps": 2.66,
+ "max_up_mbps": 16.59,
+ "clean_exits": 179,
+ "residential_exits": 565,
+ "mobile_exits": 5,
+ "mismatches": 0,
+ "historical_known": 1708,
+ "revived": 507,
+ "avg_connect_ms": 2997.10777385159,
  "fastest": [
   {
    "HostName": "vpn407625834",
    "IP": "66.114.142.213",
    "CountryShort": "US",
    "in_current_list": false,
-   "download_mbps": 131.33,
-   "upload_mbps": 15.87,
-   "display_name": "🇺🇸 US | Isomedia AS18530 | ↓131.3 ↑15.9Mbps | 66.114.142.213 | RES·Flag"
-  },
-  {
-   "HostName": "vpn932993769",
-   "IP": "47.150.212.85",
-   "CountryShort": "US",
-   "in_current_list": false,
-   "download_mbps": 96.4,
-   "upload_mbps": 14.8,
-   "display_name": "🇺🇸 US | Frontier AS5650 | ↓96.4 ↑14.8Mbps | 47.150.212.85 | RES·Clean"
-  },
-  {
-   "HostName": "vpn953245126",
-   "IP": "118.241.135.64",
-   "CountryShort": "JP",
-   "in_current_list": false,
-   "download_mbps": 35.23,
-   "upload_mbps": 4.54,
-   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓35.2 ↑4.5Mbps | 118.241.135.64 | RES·Flag"
+   "download_mbps": 57.86,
+   "upload_mbps": 8.71,
+   "display_name": "🇺🇸 US | Isomedia AS18530 | ↓57.9 ↑8.7Mbps | 66.114.142.213 | RES·Flag"
   },
   {
    "HostName": "vpn728489552",
    "IP": "118.241.5.212",
    "CountryShort": "JP",
    "in_current_list": false,
-   "download_mbps": 35.06,
-   "upload_mbps": 4.62,
-   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓35.1 ↑4.6Mbps | 118.241.5.212 | RES·Flag"
+   "download_mbps": 38.28,
+   "upload_mbps": 4.93,
+   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓38.3 ↑4.9Mbps | 118.241.5.212 | RES·Flag"
   },
   {
-   "HostName": "vpn678204705",
-   "IP": "189.219.64.67",
-   "CountryShort": "MX",
-   "in_current_list": false,
-   "download_mbps": 34.39,
-   "upload_mbps": 6.56,
-   "display_name": "🇲🇽 MX | Television AS265594 | ↓34.4 ↑6.6Mbps | 189.219.64.67 | RES·Clean"
-  },
-  {
-   "HostName": "vpn482888807",
-   "IP": "223.132.1.215",
+   "HostName": "vpn849985359",
+   "IP": "175.132.127.244",
    "CountryShort": "JP",
    "in_current_list": false,
-   "download_mbps": 34.23,
-   "upload_mbps": 4.56,
-   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓34.2 ↑4.6Mbps | 223.132.1.215 | RES·Flag"
+   "download_mbps": 36.76,
+   "upload_mbps": 4.91,
+   "display_name": "🇯🇵 JP | Kddi AS2516 | ↓36.8 ↑4.9Mbps | 175.132.127.244 | RES·Flag"
   },
   {
-   "HostName": "vpn358380061",
-   "IP": "118.154.9.31",
+   "HostName": "vpn167234104",
+   "IP": "39.111.221.149",
    "CountryShort": "JP",
-   "in_current_list": true,
-   "download_mbps": 32.97,
-   "upload_mbps": 4.5,
-   "display_name": "🇯🇵 JP | DION (KDDI AS2516 | ↓33.0 ↑4.5Mbps | 118.154.9.31 | RES·Clean"
+   "in_current_list": false,
+   "download_mbps": 35.64,
+   "upload_mbps": 4.71,
+   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓35.6 ↑4.7Mbps | 39.111.221.149 | RES·Flag"
   },
   {
    "HostName": "vpn336873355",
    "IP": "39.110.8.90",
    "CountryShort": "JP",
    "in_current_list": false,
-   "download_mbps": 32.25,
-   "upload_mbps": 4.29,
-   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓32.2 ↑4.3Mbps | 39.110.8.90 | RES·Flag"
+   "download_mbps": 35.31,
+   "upload_mbps": 4.62,
+   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓35.3 ↑4.6Mbps | 39.110.8.90 | RES·Flag"
+  },
+  {
+   "HostName": "vpn537511968",
+   "IP": "133.32.133.240",
+   "CountryShort": "JP",
+   "in_current_list": false,
+   "download_mbps": 32.83,
+   "upload_mbps": 4.37,
+   "display_name": "🇯🇵 JP | ARTERIA Networks AS2519 | ↓32.8 ↑4.4Mbps | 133.32.133.240 | RES·Flag"
+  },
+  {
+   "HostName": "vpn724833364",
+   "IP": "118.240.250.95",
+   "CountryShort": "JP",
+   "in_current_list": false,
+   "download_mbps": 32.78,
+   "upload_mbps": 3.04,
+   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓32.8 ↑3.0Mbps | 118.240.250.95 | RES·Flag"
+  },
+  {
+   "HostName": "vpn909153861",
+   "IP": "138.64.96.118",
+   "CountryShort": "JP",
+   "in_current_list": false,
+   "download_mbps": 32.67,
+   "upload_mbps": 4.48,
+   "display_name": "🇯🇵 JP | ASAHI Net AS4685 | ↓32.7 ↑4.5Mbps | 138.64.96.118 | RES·Flag"
   },
   {
    "HostName": "vpn831230332",
    "IP": "147.192.140.77",
    "CountryShort": "JP",
    "in_current_list": false,
-   "download_mbps": 32.2,
-   "upload_mbps": 4.25,
-   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓32.2 ↑4.2Mbps | 147.192.140.77 | RES·Flag"
+   "download_mbps": 31.34,
+   "upload_mbps": 4.37,
+   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓31.3 ↑4.4Mbps | 147.192.140.77 | RES·Flag"
   },
   {
-   "HostName": "vpn393952557",
-   "IP": "160.86.192.75",
+   "HostName": "vpn761093832",
+   "IP": "121.102.147.208",
    "CountryShort": "JP",
    "in_current_list": false,
-   "download_mbps": 32.05,
-   "upload_mbps": 4.35,
-   "display_name": "🇯🇵 JP | Sony Network AS2527 | ↓32.0 ↑4.3Mbps | 160.86.192.75 | RES·Flag"
+   "download_mbps": 30.19,
+   "upload_mbps": 3.08,
+   "display_name": "🇯🇵 JP | Internet Initiative AS2497 | ↓30.2 ↑3.1Mbps | 121.102.147.208 | RES·Clean"
   }
  ],
  "failure_breakdown": {
-  "connect_timeout": 1032,
-  "auth_failed": 168,
-  "egress_verification_failed": 12
+  "connect_timeout": 1053,
+  "auth_failed": 169,
+  "egress_verification_failed": 18
  },
- "runner_ip": "20.171.198.167",
+ "runner_ip": "20.120.253.129",
  "run": {
-  "number": "26",
-  "url": "https://github.com/onlyactions/vpngate-monitor/actions/runs/46224762375",
+  "number": "27",
+  "url": "https://github.com/onlyactions/vpngate-monitor/actions/runs/46355054427",
   "event": "schedule",
-  "generated_at": "2026-11-29T04:38:26Z"
+  "generated_at": "2026-11-30T04:56:13Z"
  }
 }
