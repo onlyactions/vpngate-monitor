@@ -16,49 +16,49 @@
 
 | | |
 |---|---|
-| **Run** | [#31 · view run](https://github.com/onlyactions/vpngate-monitor/actions/runs/47519016072) · 2026-12-05 12:19:41 UTC · trigger: `schedule` |
-| **Servers fetched (unique)** | **96** |
-| **Duplicates removed** | 0 exact + 0 same-IP |
-| **Servers tested** | **2,005 of 2,005** — all 96 current + 1,909 historical (every server seen in the API within 30 days) |
-| **✅ Verified alive** (tunnel up + egress proven) | **639** — 63 from the current list + 576 historical ♻️ |
-| **❌ Dead / unusable** | 1,366 |
-| **Usability** | **65.6%** of everything VPN Gate lists right now actually works |
-| **⚡ Measured download (avg / median / max)** | **10.8 / 12.5 / 24.8 Mbps** |
-| **⚡ Measured upload (avg / max)** | **1.8 / 4.0 Mbps** |
-| **🧼 Exit IP reputation** | **130** unflagged ('clean') · **639** residential · **8** mobile · rest datacenter/flagged |
-| **🚀 Fastest verified** | **vpn422016110** · 🇯🇵 Japan · **24.8 Mbps** |
+| **Run** | [#32 · view run](https://github.com/onlyactions/vpngate-monitor/actions/runs/47648389364) · 2026-12-06 12:17:37 UTC · trigger: `schedule` |
+| **Servers fetched (unique)** | **95** |
+| **Duplicates removed** | 0 exact + 2 same-IP |
+| **Servers tested** | **2,001 of 2,001** — all 95 current + 1,906 historical (every server seen in the API within 30 days) |
+| **✅ Verified alive** (tunnel up + egress proven) | **687** — 67 from the current list + 620 historical ♻️ |
+| **❌ Dead / unusable** | 1,314 |
+| **Usability** | **70.5%** of everything VPN Gate lists right now actually works |
+| **⚡ Measured download (avg / median / max)** | **10.5 / 12.2 / 50.9 Mbps** |
+| **⚡ Measured upload (avg / max)** | **1.8 / 6.8 Mbps** |
+| **🧼 Exit IP reputation** | **152** unflagged ('clean') · **687** residential · **5** mobile · rest datacenter/flagged |
+| **🚀 Fastest verified** | **vpn794685154** · 🇺🇸 United States · **50.9 Mbps** |
 | **🧭 Exit-country mismatches** | 3 (server exits somewhere else than it claims) |
-| **🤝 Handshake time (alive, avg)** | 3.2 s |
+| **🤝 Handshake time (alive, avg)** | 3.4 s |
 
 ## 🚀 Fastest verified servers
 
 Each row is fully described by its display name (see [How to read the names](#-how-to-read-the-names) below): country, ISP + AS of the **verified exit IP**, measured download/upload speed, the exit IP itself and its reputation.
 
 ```text
-1. 🇯🇵 JP | Sony Network AS2527 | ↓24.8 ↑3.2Mbps | 164.70.156.68 | RES·Flag  (vpn422016110)
-2. 🇯🇵 JP | Sony Network AS2527 | ↓24.8 ↑3.2Mbps | 223.132.1.215 | RES·Flag  (vpn482888807)
-3. 🇨🇦 CA | Shaw Communications AS6327 | ↓24.4 ↑2.3Mbps | 184.68.30.115 | MOB·Clean  (vpn491348575)
-4. 🇯🇵 JP | ASAHI Net AS4685 | ↓24.4 ↑3.2Mbps | 138.64.69.108 | RES·Flag  (vpn370117367)
-5. 🇯🇵 JP | Kddi AS2516 | ↓24.1 ↑3.1Mbps | 175.132.127.244 | RES·Flag  (vpn849985359)
-6. 🇯🇵 JP | Sony Network AS2527 | ↓24.1 ↑3.2Mbps | 131.147.36.66 | RES·Flag  (vpn189019752)
-7. 🇯🇵 JP | ASAHI Net AS4685 | ↓23.9 ↑3.1Mbps | 138.64.97.146 | RES·Flag  (vpn821116418)
-8. 🇯🇵 JP | Sony Network AS2527 | ↓23.7 ↑3.1Mbps | 39.111.221.149 | RES·Flag  (vpn167234104)
-9. 🇯🇵 JP | Sony Network AS2527 | ↓23.6 ↑3.1Mbps | 39.110.8.90 | RES·Flag  (vpn336873355)
-10. 🇯🇵 JP | its communications AS9365 | ↓23.4 ↑3.2Mbps | 163.58.83.64 | RES·Flag  (vpn649976307)
+1. 🇺🇸 US | Google Fiber AS16591 | ↓50.9 ↑4.2Mbps | 136.33.113.84 | RES·Clean  (vpn794685154)
+2. 🇯🇵 JP | Sony Network AS2527 | ↓24.2 ↑3.1Mbps | 223.132.1.215 | RES·Flag  (vpn482888807)
+3. 🇲🇽 MX | Uninet S.A. de C.V AS8151 | ↓23.8 ↑2.8Mbps | 187.149.99.126 | RES·Clean  (cetsssa)
+4. 🇯🇵 JP | Kddi AS2516 | ↓23.6 ↑3.1Mbps | 175.132.127.244 | RES·Flag  (vpn849985359)
+5. 🇯🇵 JP | Sony Network AS2527 | ↓23.6 ↑3.1Mbps | 131.147.36.66 | RES·Flag  (vpn189019752)
+6. 🇯🇵 JP | Sony Network AS2527 | ↓23.1 ↑3.1Mbps | 39.110.8.90 | RES·Flag  (vpn336873355)
+7. 🇯🇵 JP | ASAHI Net AS4685 | ↓22.9 ↑3.0Mbps | 138.64.83.11 | RES·Flag  (vpn939813472)
+8. 🇯🇵 JP | its communications AS9365 | ↓22.8 ↑3.1Mbps | 163.58.83.64 | RES·Flag  (vpn649976307)
+9. 🇯🇵 JP | ARTERIA Networks AS2519 | ↓22.8 ↑3.0Mbps | 133.32.218.108 | RES·Clean  (vpn631961908)
+10. 🇯🇵 JP | ASAHI Net AS4685 | ↓22.4 ↑3.0Mbps | 138.64.97.146 | RES·Flag  (vpn821116418)
 ```
 
 | # | Server | Country | Endpoint | Exit IP (verified) | ISP · AS · rep | Measured ↓ | Measured ↑ | Claimed ↓ | Score |
 |---:|---|---|---|---|---|---:|---:|---:|---:|
-| 1 | `vpn422016110` | 🇯🇵 JP | `164.70.156.68:1195`/udp | `164.70.156.68` | Sony Network AS2527 RES·Flag | **24.8 Mbps** | 3.2 Mbps | 849.7 Mbps | 644,148 |
-| 2 | `vpn482888807` | 🇯🇵 JP | `223.132.1.215:1195`/udp | `223.132.1.215` | Sony Network AS2527 RES·Flag | **24.8 Mbps** | 3.2 Mbps | 925.0 Mbps | 1,156,381 |
-| 3 | `vpn491348575` | 🇨🇦 CA | `184.68.30.116:1697`/tcp | `184.68.30.115` | Shaw Communications AS6327 MOB·Clean | **24.4 Mbps** | 2.3 Mbps | 17.4 Mbps | 1,167,208 |
-| 4 | `vpn370117367` | 🇯🇵 JP | `138.64.69.108:54815`/udp | `138.64.69.108` | ASAHI Net AS4685 RES·Flag | **24.4 Mbps** | 3.2 Mbps | 282.6 Mbps | 669,003 |
-| 5 | `vpn849985359` | 🇯🇵 JP | `175.132.127.244:1783`/udp | `175.132.127.244` | Kddi AS2516 RES·Flag | **24.1 Mbps** | 3.1 Mbps | 166.1 Mbps | 668,829 |
-| 6 | `vpn189019752` | 🇯🇵 JP | `131.147.36.66:1195`/udp | `131.147.36.66` | Sony Network AS2527 RES·Flag | **24.1 Mbps** | 3.2 Mbps | 939.0 Mbps | 586,535 |
-| 7 | `vpn821116418` | 🇯🇵 JP | `138.64.97.146:21635`/udp | `138.64.97.146` | ASAHI Net AS4685 RES·Flag | **23.9 Mbps** | 3.1 Mbps | 741.3 Mbps | 1,419,159 |
-| 8 | `vpn167234104` | 🇯🇵 JP | `39.111.221.149:1195`/udp | `39.111.221.149` | Sony Network AS2527 RES·Flag | **23.7 Mbps** | 3.1 Mbps | 715.4 Mbps | 618,855 |
-| 9 | `vpn336873355` | 🇯🇵 JP | `39.110.8.90:1806`/udp | `39.110.8.90` | Sony Network AS2527 RES·Flag | **23.6 Mbps** | 3.1 Mbps | 975.0 Mbps | 574,001 |
-| 10 | `vpn649976307` | 🇯🇵 JP | `163.58.83.64:1822`/udp | `163.58.83.64` | its communications AS9365 RES·Flag | **23.4 Mbps** | 3.2 Mbps | 319.8 Mbps | 586,080 |
+| 1 | `vpn794685154` | 🇺🇸 US | `136.33.113.84:1295`/tcp | `136.33.113.84` | Google Fiber AS16591 RES·Clean | **50.9 Mbps** | 4.2 Mbps | 0.0 Mbps | 1,012,478 |
+| 2 | `vpn482888807` | 🇯🇵 JP | `223.132.1.215:1195`/udp | `223.132.1.215` | Sony Network AS2527 RES·Flag | **24.2 Mbps** | 3.1 Mbps | 925.0 Mbps | 1,156,381 |
+| 3 | `cetsssa` | 🇲🇽 MX | `187.149.99.126:992`/tcp | `187.149.99.126` | Uninet S.A. de C.V AS8151 RES·Clean | **23.8 Mbps** | 2.8 Mbps | 40.7 Mbps | 555,168 |
+| 4 | `vpn849985359` | 🇯🇵 JP | `175.132.127.244:1783`/udp | `175.132.127.244` | Kddi AS2516 RES·Flag | **23.6 Mbps** | 3.1 Mbps | 166.1 Mbps | 668,829 |
+| 5 | `vpn189019752` | 🇯🇵 JP | `131.147.36.66:1195`/udp | `131.147.36.66` | Sony Network AS2527 RES·Flag | **23.6 Mbps** | 3.1 Mbps | 939.0 Mbps | 586,535 |
+| 6 | `vpn336873355` | 🇯🇵 JP | `39.110.8.90:1806`/udp | `39.110.8.90` | Sony Network AS2527 RES·Flag | **23.1 Mbps** | 3.1 Mbps | 975.0 Mbps | 574,001 |
+| 7 | `vpn939813472` | 🇯🇵 JP | `138.64.83.11:23875`/udp | `138.64.83.11` | ASAHI Net AS4685 RES·Flag | **22.9 Mbps** | 3.0 Mbps | 598.6 Mbps | 579,285 |
+| 8 | `vpn649976307` | 🇯🇵 JP | `163.58.83.64:1822`/udp | `163.58.83.64` | its communications AS9365 RES·Flag | **22.8 Mbps** | 3.1 Mbps | 310.6 Mbps | 660,914 |
+| 9 | `vpn631961908` | 🇯🇵 JP | `133.32.218.108:5517`/udp | `133.32.218.108` | ARTERIA Networks AS2519 RES·Clean | **22.8 Mbps** | 3.0 Mbps | 742.8 Mbps | 614,420 |
+| 10 | `vpn821116418` | 🇯🇵 JP | `138.64.97.146:21635`/udp | `138.64.97.146` | ASAHI Net AS4685 RES·Flag | **22.4 Mbps** | 3.0 Mbps | 741.3 Mbps | 1,419,159 |
 
 *Measured = 5 MB download + 512 KB upload through the live tunnel to speed.cloudflare.com. Claimed = the server's self-reported line speed in the VPN Gate API. Exit IP/ISP/reputation are looked up from ip-api after the tunnels close. 'Historical' servers are no longer in the API's current top list but still answered our tunnel — we keep re-testing everything we have ever seen.*
 
@@ -86,61 +86,61 @@ Every verified server gets a display name that tells you everything about **what
 
 | # | Server | Country | Score | Claimed ↓ | Measured ↓ | Measured ↑ | Sessions | Uptime | Log policy |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | `public-vpn-113` | 🇯🇵 JP | 3,102,913 | 293.5 Mbps | 7.1 Mbps | 2.2 Mbps | 115 | 37.9 d | 2weeks |
-| 2 | `public-vpn-100` | 🇯🇵 JP | 3,003,937 | 236.1 Mbps | 14.1 Mbps | 2.5 Mbps | 179 | 16.9 d | 2weeks |
-| 3 | `public-vpn-153` | 🇯🇵 JP | 2,987,427 | 417.7 Mbps | 8.0 Mbps | 2.4 Mbps | 98 | 33.9 d | 2weeks |
-| 4 | `public-vpn-228` | 🇯🇵 JP | 2,951,023 | 183.0 Mbps | 7.8 Mbps | 1.7 Mbps | 100 | 42.2 d | 2weeks |
-| 5 | `public-vpn-258` | 🇯🇵 JP | 2,927,383 | 194.9 Mbps | 10.7 Mbps | 0.7 Mbps | 64 | 16.9 d | 2weeks |
-| 6 | `public-vpn-237` | 🇯🇵 JP | 2,923,473 | 257.7 Mbps | 1.0 Mbps | 0.7 Mbps | 96 | 33.9 d | 2weeks |
-| 7 | `public-vpn-154` | 🇯🇵 JP | 2,815,821 | 282.2 Mbps | 9.1 Mbps | 1.8 Mbps | 59 | 36.9 d | 2weeks |
-| 8 | `public-vpn-159` | 🇯🇵 JP | 2,780,494 | 275.9 Mbps | 13.5 Mbps | 1.6 Mbps | 51 | 37.9 d | 2weeks |
-| 9 | `public-vpn-120` | 🇯🇵 JP | 2,774,719 | 384.1 Mbps | 15.0 Mbps | 2.5 Mbps | 152 | 42.2 d | 2weeks |
-| 10 | `public-vpn-82` | 🇯🇵 JP | 2,745,812 | 269.7 Mbps | 14.2 Mbps | 1.2 Mbps | 92 | 31.3 d | 2weeks |
+| 1 | `public-vpn-113` | 🇯🇵 JP | 3,102,913 | 293.5 Mbps | 14.3 Mbps | 2.0 Mbps | 115 | 37.9 d | 2weeks |
+| 2 | `public-vpn-152` | 🇯🇵 JP | 3,051,929 | 229.2 Mbps | 14.2 Mbps | 2.4 Mbps | 156 | 42.2 d | 2weeks |
+| 3 | `public-vpn-195` | 🇯🇵 JP | 2,976,975 | 273.3 Mbps | 4.6 Mbps | 0.2 Mbps | 102 | 42.2 d | 2weeks |
+| 4 | `public-vpn-258` | 🇯🇵 JP | 2,927,383 | 194.9 Mbps | 10.6 Mbps | 0.7 Mbps | 64 | 16.9 d | 2weeks |
+| 5 | `public-vpn-237` | 🇯🇵 JP | 2,923,473 | 257.7 Mbps | 11.2 Mbps | 1.5 Mbps | 96 | 33.9 d | 2weeks |
+| 6 | `public-vpn-142` | 🇯🇵 JP | 2,887,777 | 792.9 Mbps | 11.4 Mbps | 2.1 Mbps | 102 | 33.9 d | 2weeks |
+| 7 | `public-vpn-126` | 🇯🇵 JP | 2,878,776 | 569.1 Mbps | 12.6 Mbps | 2.3 Mbps | 117 | 29.9 d | 2weeks |
+| 8 | `public-vpn-79` | 🇯🇵 JP | 2,871,092 | 246.9 Mbps | 13.2 Mbps | 2.1 Mbps | 53 | 35.9 d | 2weeks |
+| 9 | `public-vpn-160` | 🇯🇵 JP | 2,839,108 | 290.8 Mbps | 14.3 Mbps | 1.9 Mbps | 153 | 32.9 d | 2weeks |
+| 10 | `public-vpn-185` | 🇯🇵 JP | 2,833,369 | 234.7 Mbps | 5.4 Mbps | 0.5 Mbps | 125 | 32.9 d | 2weeks |
 
 ## 🌍 Countries
 
 | Country | Servers | Verified alive | Best measured ↓ | Fastest server |
 |---|---:|---:|---:|---|
-| 🇯🇵 Japan (JP) | 882 | 350 | 24.8 Mbps | `vpn422016110` |
-| 🇰🇷 Korea Republic of (KR) | 679 | 252 | 18.8 Mbps | `vpn737724616` |
-| 🇷🇺 Russian Federation (RU) | 170 | 10 | 18.0 Mbps | `vpn323964945` |
-| 🇹🇭 Thailand (TH) | 94 | 5 | 15.7 Mbps | `vpn605489791` |
-| 🇺🇸 United States (US) | 45 | 2 | 3.0 Mbps | `vpn956123835` |
-| 🇻🇳 Viet Nam (VN) | 32 | 5 | 10.8 Mbps | `vpn764427404` |
-| 🇦🇺 Australia (AU) | 9 | 1 | 0.5 Mbps | `vpn618946778` |
+| 🇯🇵 Japan (JP) | 885 | 367 | 24.2 Mbps | `vpn482888807` |
+| 🇰🇷 Korea Republic of (KR) | 681 | 280 | 20.4 Mbps | `vpn384923948` |
+| 🇷🇺 Russian Federation (RU) | 169 | 11 | 18.7 Mbps | `vpn925061588` |
+| 🇹🇭 Thailand (TH) | 95 | 8 | 15.6 Mbps | `vpn612027927` |
+| 🇺🇸 United States (US) | 44 | 3 | 50.9 Mbps | `vpn794685154` |
+| 🇻🇳 Viet Nam (VN) | 29 | 3 | 10.2 Mbps | `vpn251339137` |
+| 🇦🇺 Australia (AU) | 9 | 1 | 8.7 Mbps | `vpn327224984` |
 | 🇦🇷 Argentina (AR) | 7 | 0 | 0.0 Mbps | `` |
-| 🇧🇷 Brazil (BR) | 5 | 0 | 0.0 Mbps | `` |
-| 🇨🇦 Canada (CA) | 5 | 2 | 24.4 Mbps | `vpn491348575` |
-| 🇬🇧 United Kingdom (GB) | 5 | 1 | 2.9 Mbps | `vpn178694931` |
-| 🇮🇩 Indonesia (ID) | 5 | 1 | 10.5 Mbps | `vpn104-cyberdewata` |
-| 🇲🇽 Mexico (MX) | 5 | 1 | 19.2 Mbps | `cetsssa` |
-| 🇵🇪 Peru (PE) | 5 | 1 | 19.5 Mbps | `vpn378459626` |
-| 🇮🇳 India (IN) | 4 | 1 | 0.4 Mbps | `vpn359610091` |
+| 🇨🇦 Canada (CA) | 5 | 2 | 16.5 Mbps | `vpn111017151` |
+| 🇮🇩 Indonesia (ID) | 5 | 1 | 11.1 Mbps | `vpn104-cyberdewata` |
+| 🇲🇽 Mexico (MX) | 5 | 1 | 23.8 Mbps | `cetsssa` |
+| 🇵🇪 Peru (PE) | 5 | 0 | 0.0 Mbps | `` |
+| 🇧🇷 Brazil (BR) | 4 | 0 | 0.0 Mbps | `` |
+| 🇬🇧 United Kingdom (GB) | 4 | 1 | 1.5 Mbps | `vpn178694931` |
+| 🇮🇳 India (IN) | 4 | 1 | 0.3 Mbps | `vpn359610091` |
 | 🇦🇪 United Arab Emirates (AE) | 3 | 0 | 0.0 Mbps | `` |
 | 🇪🇨 Ecuador (EC) | 3 | 0 | 0.0 Mbps | `` |
 | 🇭🇷 Croatia (LOCAL Name: Hrvatska) (HR) | 3 | 3 | 1.5 Mbps | `vpn981204829` |
-| 🇲🇲 Myanmar (MM) | 3 | 0 | 0.0 Mbps | `` |
-| 🇵🇦 Panama (PA) | 3 | 1 | 1.5 Mbps | `vpn743273359` |
+| 🇳🇿 New Zealand (NZ) | 3 | 0 | 0.0 Mbps | `` |
+| 🇵🇦 Panama (PA) | 3 | 0 | 0.0 Mbps | `` |
 | 🇻🇪 Venezuela (VE) | 3 | 0 | 0.0 Mbps | `` |
 | 🇧🇾 Belarus (BY) | 2 | 0 | 0.0 Mbps | `` |
 | 🇨🇳 China (CN) | 2 | 0 | 0.0 Mbps | `` |
 | 🇨🇴 Colombia (CO) | 2 | 0 | 0.0 Mbps | `` |
-| 🇭🇰 Hong Kong (HK) | 2 | 0 | 0.0 Mbps | `` |
+| 🇭🇰 Hong Kong (HK) | 2 | 1 | 0.6 Mbps | `vpn942711940` |
 | 🇮🇹 Italy (IT) | 2 | 0 | 0.0 Mbps | `` |
-| 🇯🇴 Jordan (JO) | 2 | 0 | 0.0 Mbps | `` |
-| 🇲🇾 Malaysia (MY) | 2 | 1 | 0.5 Mbps | `vpn667888734` |
 | 🇳🇱 Netherlands (NL) | 2 | 0 | 0.0 Mbps | `` |
-| 🇳🇿 New Zealand (NZ) | 2 | 1 | 21.5 Mbps | `vpn640114063` |
 | 🇵🇭 Philippines (PH) | 2 | 0 | 0.0 Mbps | `` |
 | 🇷🇴 Romania (RO) | 2 | 0 | 0.0 Mbps | `` |
-| 🇸🇪 Sweden (SE) | 2 | 0 | 0.0 Mbps | `` |
-| 🇹🇼 Taiwan (TW) | 2 | 0 | 0.0 Mbps | `` |
+| 🇸🇪 Sweden (SE) | 2 | 1 | 11.2 Mbps | `vpn753712822` |
+| 🇹🇼 Taiwan (TW) | 2 | 1 | 10.0 Mbps | `vpn503500791` |
 | 🇨🇭 Switzerland (CH) | 1 | 0 | 0.0 Mbps | `` |
 | 🇩🇪 Germany (DE) | 1 | 0 | 0.0 Mbps | `` |
 | 🇫🇷 France (FR) | 1 | 0 | 0.0 Mbps | `` |
-| 🇬🇩 Grenada (GD) | 1 | 0 | 0.0 Mbps | `` |
+| 🇬🇩 Grenada (GD) | 1 | 1 | 14.3 Mbps | `diamondgnd` |
 | 🇮🇷 Iran (ISLAMIC Republic Of) (IR) | 1 | 0 | 0.0 Mbps | `` |
-| 🇰🇬 Kyrgyzstan (KG) | 1 | 1 | 3.5 Mbps | `vpn571765258` |
+| 🇯🇴 Jordan (JO) | 1 | 0 | 0.0 Mbps | `` |
+| 🇰🇬 Kyrgyzstan (KG) | 1 | 1 | 1.3 Mbps | `vpn571765258` |
+| 🇲🇲 Myanmar (MM) | 1 | 0 | 0.0 Mbps | `` |
+| 🇲🇾 Malaysia (MY) | 1 | 0 | 0.0 Mbps | `` |
 | … | +3 more countries | | | |
 
 ## 🕵️ Claim vs. reality
@@ -149,18 +149,18 @@ The VPN Gate `Speed` field is whatever the server *claims*. Here is the truth, m
 
 | Server | Country | Claims | Delivers | Reality ratio |
 |---|---|---:|---:|---:|
-| `laud` | 🇯🇵 JP | 693 Mbps | 0.3 Mbps | 0% |
-| `vpn859005905` | 🇰🇷 KR | 304 Mbps | 0.2 Mbps | 0% |
-| `vpn184169581` | 🇯🇵 JP | 710 Mbps | 0.6 Mbps | 0% |
-| `vpn114465758` | 🇰🇷 KR | 476 Mbps | 0.4 Mbps | 0% |
-| `vpn618946778` | 🇦🇺 AU | 493 Mbps | 0.5 Mbps | 0% |
-| `vpn419941365` | 🇯🇵 JP | 853 Mbps | 0.9 Mbps | 0% |
-| `vpn239399759` | 🇯🇵 JP | 713 Mbps | 0.8 Mbps | 0% |
-| `vpn359610091` | 🇮🇳 IN | 308 Mbps | 0.4 Mbps | 0% |
-| `vpn667888734` | 🇲🇾 MY | 379 Mbps | 0.5 Mbps | 0% |
-| `vpn718496341` | 🇯🇵 JP | 120 Mbps | 0.2 Mbps | 0% |
+| `vpn184169581` | 🇯🇵 JP | 710 Mbps | 0.0 Mbps | 0% |
+| `vpn949825988` | 🇯🇵 JP | 260 Mbps | 0.1 Mbps | 0% |
+| `vpn831105538` | 🇯🇵 JP | 434 Mbps | 0.1 Mbps | 0% |
+| `vpn718496341` | 🇯🇵 JP | 120 Mbps | 0.1 Mbps | 0% |
+| `vpn419941365` | 🇯🇵 JP | 853 Mbps | 0.4 Mbps | 0% |
+| `vpn749088649` | 🇰🇷 KR | 391 Mbps | 0.3 Mbps | 0% |
+| `public-vpn-240` | 🇯🇵 JP | 179 Mbps | 0.1 Mbps | 0% |
+| `vpn874975698` | 🇰🇷 KR | 375 Mbps | 0.4 Mbps | 0% |
+| `vpn359610091` | 🇮🇳 IN | 308 Mbps | 0.3 Mbps | 0% |
+| `vpn562153292` | 🇯🇵 JP | 473 Mbps | 0.6 Mbps | 0% |
 
-Most honest of this round: `vpn491348575` (24 Mbps), `vpn940788711` (15 Mbps), `vpn774482453` (10 Mbps), `vpn434117392` (9 Mbps), `vpn737724616` (19 Mbps).
+Most honest of this round: `vpn748367065` (11 Mbps), `vpn774482453` (10 Mbps), `vpn940788711` (15 Mbps), `vpn434117392` (9 Mbps), `vpn737724616` (20 Mbps).
 
 ## 🧭 Exit-country mismatches
 
@@ -168,18 +168,19 @@ These servers are listed under one country but your traffic **actually exits som
 
 | Server | Claims | Actually exits via | Exit IP | Measured ↓ |
 |---|---|---|---|---:|
-| `vpn962496160` | 🇭🇷 HR | 🇧🇬 BG | `150.40.105.24` | 1.3 Mbps |
-| `vpn457795651` | 🇭🇷 HR | 🇧🇬 BG | `150.40.105.20` | 1.3 Mbps |
+| `vpn962496160` | 🇭🇷 HR | 🇧🇬 BG | `150.40.105.24` | 1.4 Mbps |
+| `vpn457795651` | 🇭🇷 HR | 🇧🇬 BG | `150.40.105.20` | 1.4 Mbps |
 | `vpn981204829` | 🇭🇷 HR | 🇧🇬 BG | `150.40.105.12` | 1.5 Mbps |
 
 ## 📈 History
 
-Alive % trend (last 41 runs): `██▇▆▆▁▄▅▄▃▄█▄▄▄▄▄▄▃▃▃▃▃▂▃▂▂▂▂▁▂▂▂▁▁▁▁▁▁▁▁`
+Alive % trend (last 42 runs): `██▇▆▆▁▄▅▄▃▄█▄▄▄▄▄▄▃▃▃▃▃▂▃▂▂▂▂▁▂▂▂▁▁▁▁▁▁▁▁▁`
 
-Avg measured speed (Mbps): `▄▅▁▅▁▆▅▄▁▃▁▄▃▄▄▅▅██▄▅█▃▇▄▂▅▅▆▅▆█▆▆█▃██▃▃▇`
+Avg measured speed (Mbps): `▄▅▁▅▁▆▅▄▁▃▁▄▃▄▄▅▅██▄▅█▃▇▄▂▅▅▆▅▆█▆▆█▃██▃▃▇▃`
 
 | Run at | Fetched | Alive | Alive % | Avg ↓ | Max ↓ | Avg ↑ | Mismatches |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-05 12:19:41 UTC | 96 | 639 | 32% | 10.8 | 24.8 | 1.8 | 3 |
 | 2026-12-04 04:38:29 UTC | 97 | 576 | 29% | 14.2 | 81.8 | 2.5 | 5 |
 | 2026-12-03 02:46:26 UTC | 90 | 545 | 29% | 10.8 | 24.7 | 1.8 | 3 |
 | 2026-12-01 05:32:41 UTC | 92 | 582 | 32% | 11.1 | 35.2 | 1.9 | 0 |
@@ -194,7 +195,6 @@ Avg measured speed (Mbps): `▄▅▁▅▁▆▅▄▁▃▁▄▃▄▄▅▅�
 | 2026-11-24 04:29:47 UTC | 87 | 452 | 33% | 12.1 | 39.7 | 0.0 | 1 |
 | 2026-11-23 04:37:36 UTC | 92 | 479 | 36% | 13.3 | 39.2 | 0.0 | 2 |
 | 2026-11-22 04:22:09 UTC | 95 | 445 | 35% | 12.3 | 35.6 | 0.0 | 2 |
-| 2026-11-21 04:18:18 UTC | 93 | 435 | 36% | 12.0 | 28.8 | 0.0 | 2 |
 
 ## ⚙️ How the pipeline works
 
@@ -258,4 +258,4 @@ Field units: `Score` points · `Ping` ms · `Speed` bit/s (self-reported) · `Up
 Code: MIT. Data: originates from VPN Gate's public API — respect their terms.
 
 ---
-*Auto-generated by [run #31](https://github.com/onlyactions/vpngate-monitor/actions/runs/47519016072) at 2026-12-05 12:34:27 UTC. Next scheduled run: daily 03:23 UTC.*
+*Auto-generated by [run #32](https://github.com/onlyactions/vpngate-monitor/actions/runs/47648389364) at 2026-12-06 12:32:18 UTC. Next scheduled run: daily 03:23 UTC.*
